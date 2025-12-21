@@ -14,3 +14,6 @@ Next steps:
 Docker research
 C++ application planning
 
+Student 2:
+Reviewed Docker requirements
+Planned container structure
