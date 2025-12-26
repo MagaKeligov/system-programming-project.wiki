@@ -5,4 +5,8 @@ Goals:
 Prepare Docker container architecture
 Define docker-compose services
 Assign Docker tasks
-Status: In progress
+Status: In progress 
+
+Student 2:
+Created Dockerfile skeleton
+Created docker-compose skeleton
