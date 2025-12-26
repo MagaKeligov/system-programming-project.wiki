@@ -1,0 +1,8 @@
+## Week 2
+Start date: 21/12
+
+Goals:
+Prepare Docker container architecture
+Define docker-compose services
+Assign Docker tasks
+Status: In progress
